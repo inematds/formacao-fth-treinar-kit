@@ -1,0 +1,6 @@
+{
+  "sistema": "Windows",
+  "arquitetura": "AMD64",
+  "python": "3.12.3",
+  "gpus": []
+}

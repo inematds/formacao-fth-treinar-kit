@@ -1,0 +1,12 @@
+{
+  "sistema": "Linux",
+  "arquitetura": "aarch64",
+  "python": "3.12.3",
+  "gpus": [
+    {
+      "nome": "NVIDIA (exemplo ARM)",
+      "driver": "580.95",
+      "memoria_mb": 131072
+    }
+  ]
+}
