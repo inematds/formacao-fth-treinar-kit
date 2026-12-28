@@ -1,0 +1,11 @@
+algorithm:
+  entropy_coef: 0.01
+  gamma: 0.99
+  learning_rate: 0.001
+experiment_name: g1_velocity
+logger: tensorboard
+max_iterations: 1001
+num_steps_per_env: 24
+run_name: ''
+save_interval: 100
+seed: 42
