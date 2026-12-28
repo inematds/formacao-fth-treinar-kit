@@ -1,0 +1,31 @@
+{
+  "robo": "Unitree G1, 29 juntas",
+  "tarefa": "Unitree-G1-Flat",
+  "versao_do_treinador": "unitree_rl_mjlab 9a8e131",
+  "corrida": "../corridas/saudavel",
+  "dado": {
+    "nome": "nenhum",
+    "licenca": "",
+    "credito": ""
+  },
+  "prova_sim": {
+    "episodios": 30,
+    "sementes": [
+      1,
+      2,
+      3
+    ],
+    "quedas": 1,
+    "empurrao": true
+  },
+  "prova_segundo_sim": {
+    "qual": "unitree_mujoco",
+    "episodios": 10,
+    "quedas": 2
+  },
+  "limites": [
+    "não sobe degrau nem escada",
+    "não levanta sozinha depois de cair"
+  ],
+  "robo_real": false
+}

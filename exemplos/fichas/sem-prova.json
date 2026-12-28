@@ -1,0 +1,26 @@
+{
+  "robo": "Unitree G1, 29 juntas",
+  "tarefa": "Unitree-G1-Flat",
+  "versao_do_treinador": "unitree_rl_mjlab 9a8e131",
+  "corrida": "../corridas/saudavel",
+  "dado": {
+    "nome": "nenhum",
+    "licenca": "",
+    "credito": ""
+  },
+  "prova_sim": {
+    "episodios": 1,
+    "sementes": [
+      42
+    ],
+    "quedas": 0,
+    "empurrao": false
+  },
+  "prova_segundo_sim": {
+    "qual": "",
+    "episodios": 0,
+    "quedas": null
+  },
+  "limites": [],
+  "robo_real": true
+}
