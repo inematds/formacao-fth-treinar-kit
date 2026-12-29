@@ -55,7 +55,7 @@ meu-treino/
 │   ├── a2a…a8a.sh        # um por etapa
 │   ├── avaliar.py        # conta quedas com empurrão
 │   └── capturar.sh       # roda os roteiros, só com TREINO_GPU=1
-└── testes/testar.py      # 13 testes
+└── testes/testar.py      # 16 testes
 ```
 
 ## 4. Passo a passo
@@ -345,7 +345,7 @@ Conferência:
 
 - `python3 ficha.py conferir exemplos/fichas/sem-prova.json` → `NÃO: 7 ponto(s) sem prova`
 - `python3 ficha.py conferir exemplos/fichas/completa.json` → `OK: ficha completa · robô real: não testado`
-- `python3 testes/testar.py` → `Ran 13 tests` e `OK`
+- `python3 testes/testar.py` → `Ran 16 tests` e `OK`
 
 Se um teste falhar, a saída mostra o comando e o que veio no lugar.
 

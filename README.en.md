@@ -56,10 +56,10 @@ This kit helps you train a humanoid in the simulator and tell whether it really 
 **And what comes with them**
 
 - **Scripts for the machine with a graphics card** ([gpu/](gpu)): install, test, train, tune, imitate, terrain, and count falls. Checked against the code, not yet run by us.
-- **Fall counter** ([gpu/avaliar.py](gpu/avaliar.py)): 30 episodes with pushes, across 3 seeds, plus a snippet ready to paste into the fact sheet.
+- **Fall counter** ([gpu/avaliar.py](gpu/avaliar.py)): 30 episodes with pushes, across 3 seeds, how many robots actually got pushed, and a snippet ready to paste into the fact sheet.
 - **Five rehearsal runs** ([exemplos/corridas/](exemplos/corridas)): made up, with a warning on screen.
 - **Sample fact sheets** ([exemplos/](exemplos)): for machine, license, and proof, both good and bad.
-- **13 automated tests** ([testes/testar.py](testes/testar.py)): check the kit's answers in seconds.
+- **16 automated tests** ([testes/testar.py](testes/testar.py)): check the kit's answers in seconds.
 - **One tag per lesson**: `aula1` to `aula8`.
 - **[Playbook](PLAYBOOK.md)** (in Portuguese): teaches you to build the kit from an empty folder, with requests for the AI.
 
@@ -77,7 +77,7 @@ cd ~/formacao-fth-treinar-kit
 python3 testes/testar.py
 ```
 
-The output ends with `Ran 13 tests` and `OK`.
+The output ends with `Ran 16 tests` and `OK`.
 
 ### Commands
 

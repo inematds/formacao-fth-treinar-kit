@@ -56,10 +56,10 @@ Este kit te sirve para entrenar un humanoide en el simulador y saber decir si de
 **Y lo que viene además**
 
 - **Scripts para la máquina con tarjeta** ([gpu/](gpu)): instalar, probar, entrenar, ajustar, imitar, terreno y contar caídas. Revisados contra el código, todavía no los hemos corrido.
-- **Contador de caídas** ([gpu/avaliar.py](gpu/avaliar.py)): 30 episodios con empujones, en 3 semillas, y el fragmento listo para pegar en la ficha.
+- **Contador de caídas** ([gpu/avaliar.py](gpu/avaliar.py)): 30 episodios con empujones, en 3 semillas, cuántos robots recibieron de verdad el empujón, y el fragmento listo para pegar en la ficha.
 - **Cinco corridas de ensayo** ([exemplos/corridas/](exemplos/corridas)): fabricadas, con el aviso en pantalla.
 - **Fichas de ejemplo** ([exemplos/](exemplos)): de máquina, de licencia y de prueba, buenas y malas.
-- **13 pruebas automáticas** ([testes/testar.py](testes/testar.py)): revisan las respuestas del kit en segundos.
+- **16 pruebas automáticas** ([testes/testar.py](testes/testar.py)): revisan las respuestas del kit en segundos.
 - **Un tag por clase**: `aula1` a `aula8`.
 - **[Playbook](PLAYBOOK.md)** (en portugués): enseña a armar el kit desde la carpeta vacía, con pedidos para la IA.
 
@@ -77,7 +77,7 @@ cd ~/formacao-fth-treinar-kit
 python3 testes/testar.py
 ```
 
-La salida termina en `Ran 13 tests` y `OK`.
+La salida termina en `Ran 16 tests` y `OK`.
 
 ### Comandos
 

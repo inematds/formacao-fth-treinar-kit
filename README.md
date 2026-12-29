@@ -56,10 +56,10 @@ Este kit serve para você treinar um humanoide no simulador e saber dizer se ele
 **E o que vem junto**
 
 - **Roteiros para a máquina com placa** ([gpu/](gpu)): instalar, testar, treinar, ajustar, imitar, terreno e contar quedas. Conferidos no código, ainda não rodados por nós.
-- **Contador de quedas** ([gpu/avaliar.py](gpu/avaliar.py)): 30 episódios com empurrão, em 3 sementes, e o trecho pronto para colar na ficha.
+- **Contador de quedas** ([gpu/avaliar.py](gpu/avaliar.py)): 30 episódios com empurrão, em 3 sementes, quantos robôs levaram mesmo o empurrão, e o trecho pronto para colar na ficha.
 - **Cinco corridas de ensaio** ([exemplos/corridas/](exemplos/corridas)): fabricadas, com o aviso na tela.
 - **Fichas de exemplo** ([exemplos/](exemplos)): de máquina, de licença e de prova, boas e ruins.
-- **13 testes automáticos** ([testes/testar.py](testes/testar.py)): conferem as respostas do kit em segundos.
+- **16 testes automáticos** ([testes/testar.py](testes/testar.py)): conferem as respostas do kit em segundos.
 - **Uma tag por aula**: `aula1` a `aula8`.
 - **[Playbook](PLAYBOOK.md)**: ensina a montar o kit da pasta vazia, com pedidos para a IA.
 
@@ -77,7 +77,7 @@ cd ~/formacao-fth-treinar-kit
 python3 testes/testar.py
 ```
 
-A saída termina em `Ran 13 tests` e `OK`.
+A saída termina em `Ran 16 tests` e `OK`.
 
 ### Comandos
 
