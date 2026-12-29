@@ -13,6 +13,8 @@ El entrenamiento en sí corre en [unitree_rl_mjlab](https://github.com/unitreero
 ## 📖 Guía de uso
 
 - [Guía ilustrada, en 5 partes](https://inematds.github.io/formacao-fth-treinar-kit/guia/es/)
+- 🎬 Vídeo: [El robot camina perfecto, hasta el empujón](https://www.youtube.com/watch?v=rKmSVmPnm1k) (2 min 44 s, en portugués)
+- 🎬 Vídeo: [19 caídas en 30 en el simulador](https://www.youtube.com/watch?v=3dSJy6VMn88) (Short, 43 s, en portugués)
 - [Curso FTH 5 · Entrenar un humanoide de verdad](https://inematds.github.io/formacao-fth-treinar-v73/): 8 clases gratis que usan este kit
 - [Playbook: de la carpeta vacía al kit](PLAYBOOK.md) (en portugués)
 
