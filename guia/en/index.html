@@ -529,7 +529,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copy the prompt and start</a>
-<a class="btn ghost" href="#parte-2">See the robot that cheats</a>
+<a class="btn ghost" href="#parte-2">See the reward that misleads</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free. With Python and Git, you can do the practice run.</span></li>
@@ -621,13 +621,13 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <article class="parte" id="parte-1" aria-labelledby="p1h">
 <div class="p-topo"><div>
 <h3 class="p-tit" id="p1h">Can your computer train a humanoid?</h3>
-<p class="resposta">It can if it has Linux, a regular PC processor (x86), and an NVIDIA graphics card. <b>If it doesn't, you can still do the whole practice run on it</b> and leave only the training to another machine, yours or a rented one.</p>
+<p class="resposta">It can if it has Linux, a regular PC processor (x86), and an NVIDIA graphics card with an up-to-date driver. <b>If it doesn't, you can still do the whole practice run on it</b> and leave only the training to another machine, yours or a rented one.</p>
 </div><figure><img alt="Humanoid robot takes its first step while held by a safety strap" height="600" loading="lazy" src="../assets/parte-1.jpg" width="900"></figure></div>
 <div class="lab">
 <h4>Pick a computer and see the kit's answer</h4>
-<div class="ops" data-grupo role="group" aria-label="Type of computer"><button type="button" data-ver="a">Linux with NVIDIA card</button><button type="button" data-ver="b">Same, with an old driver</button><button type="button" data-ver="c">Windows laptop, no card</button><button type="button" data-ver="d">ARM with NVIDIA card</button></div>
+<div class="ops" data-grupo role="group" aria-label="Type of computer"><button type="button" data-ver="a">Linux x86, NVIDIA, driver 550 or newer</button><button type="button" data-ver="b">Same, with an old driver</button><button type="button" data-ver="c">Windows laptop, no card</button><button type="button" data-ver="d">ARM with NVIDIA card</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="a"><h5><code>TRILHA: TREINAR</code> (TRACK: TRAIN)</h5><p>It meets what the trainer asks for. You can do the practice run and train.</p></div>
+<div class="cx" data-caso="a"><h5><code>TRILHA: TREINAR</code> (TRACK: TRAIN)</h5><p>The machine qualifies. Before the first training, you still need to install the trainer; lesson 2 of the course shows how, step by step.</p></div>
 <div class="cx" data-caso="b"><h5><code>TRILHA: ACOMPANHAR</code> (TRACK: FOLLOW ALONG)</h5><p>Almost there: the driver, the program that controls the card, must be version 550 or newer.</p></div>
 <div class="cx" data-caso="c"><h5><code>TRILHA: ACOMPANHAR</code> (TRACK: FOLLOW ALONG)</h5><p>The practice run works here. Training needs another machine.</p></div>
 <div class="cx" data-caso="d"><h5><code>TRILHA: ACOMPANHAR</code> (TRACK: FOLLOW ALONG)</h5><p>The card works, but the trainer doesn't list this processor. We haven't confirmed it.</p></div>
@@ -664,9 +664,9 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="ops" data-grupo role="group" aria-label="Example training"><button type="button" data-ver="a">Training 1</button><button type="button" data-ver="b">Training 2</button><button type="button" data-ver="c">Training 3</button></div>
 <p class="leg"><span class="l1">reward</span> <span class="l2">follows the speed</span></p>
 <div aria-live="polite">
-<div class="cx curva" data-caso="a"><svg viewBox="0 0 300 130" role="img" aria-label="Both lines go up and level off"><polyline class="g1" points="0,120 30,77 60,50 90,39 120,33 180,29 240,28 300,28"/><polyline class="g2" points="0,104 30,64 60,42 90,31 120,27 180,23 240,23 300,22"/></svg><div><h5><code>VEREDITO: PLATÔ</code> (VERDICT: PLATEAU)</h5><p>It stopped improving. More training won't help: change one thing.</p></div></div>
+<div class="cx curva" data-caso="a"><svg viewBox="0 0 300 130" role="img" aria-label="The reward goes up and speed following goes down"><polyline class="g1" points="0,120 30,89 60,60 90,43 120,32 180,22 240,18 300,16"/><polyline class="g2" points="0,79 30,55 60,28 90,28 120,55 150,82 180,94 240,98 300,99"/></svg><div><h5><code>VEREDITO: ATALHO</code> (VERDICT: SHORTCUT)</h5><p>The highest reward of the three, and it stopped obeying.</p></div></div>
 <div class="cx curva" data-caso="b"><svg viewBox="0 0 300 130" role="img" aria-label="The reward goes up and crashes halfway through"><polyline class="g1" points="0,120 30,79 60,56 90,46 150,41 180,45 210,90 240,114 300,114"/><polyline class="g2" points="0,108 30,78 60,56 90,42 120,34 180,26 240,24 300,23"/></svg><div><h5><code>VEREDITO: COLAPSO</code> (VERDICT: COLLAPSE)</h5><p>It forgot what it knew. Go back to the copy saved before the drop.</p></div></div>
-<div class="cx curva" data-caso="c"><svg viewBox="0 0 300 130" role="img" aria-label="The reward goes up and speed following goes down"><polyline class="g1" points="0,120 30,89 60,60 90,43 120,32 180,22 240,18 300,16"/><polyline class="g2" points="0,79 30,55 60,28 90,28 120,55 150,82 180,94 240,98 300,99"/></svg><div><h5><code>VEREDITO: ATALHO</code> (VERDICT: SHORTCUT)</h5><p>The highest reward of the three, and it stopped obeying.</p></div></div>
+<div class="cx curva" data-caso="c"><svg viewBox="0 0 300 130" role="img" aria-label="Both lines go up and level off"><polyline class="g1" points="0,120 30,77 60,50 90,39 120,33 180,29 240,28 300,28"/><polyline class="g2" points="0,104 30,64 60,42 90,31 120,27 180,23 240,23 300,22"/></svg><div><h5><code>VEREDITO: PLATÔ</code> (VERDICT: PLATEAU)</h5><p>It stopped improving. More training won't help: change one thing.</p></div></div>
 </div>
 <p class="mini">Practice trainings made up by the kit. None came from a real training.</p>
 </div>
@@ -679,7 +679,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </ol>
 <div class="quiz"><h4>Check that it's clear</h4>
 <p>In Ana's training, the reward hit a record and the “follows the speed” line fell by half. What should Ana conclude?</p>
-<div class="ops"><button type="button" data-q="The total doesn't say where the score came from. Here, the score that matters went down.">It was the best training</button><button type="button" data-q="More time reinforces what it already found. First, find out where the score comes from.">It needs more training</button><button type="button" data-q="ok|Right. It earns points without doing what was asked. The video shows how.">The robot found a shortcut</button></div>
+<div class="ops"><button type="button" data-q="The total doesn't say where the score came from. Here, the score that matters went down.">It was the best training of the three</button><button type="button" data-q="More time reinforces what it already found. First, find out where the score comes from.">It needs a little more training</button><button type="button" data-q="ok|Right. It earns points without doing what was asked. The video shows how.">The robot found a shortcut</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Dig deeper</h4>
 <details><summary>What are the five lines?</summary><p>Reward, length of each attempt, exploration (how much it's still experimenting), whether it follows the speed you asked for, and falls.</p></details>
@@ -712,7 +712,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </ol>
 <div class="quiz"><h4>Check that it's clear</h4>
 <p>Davi doubled the points for following the speed, and the reward went up. Did the robot get better?</p>
-<div class="ops"><button type="button" data-q="ok|Right. The same walk is now worth more points. Compare the separate lines and the video.">There's no way to know yet</button><button type="button" data-q="What changed was the yardstick. The same walk now adds up to more.">Yes, the score went up</button><button type="button" data-q="You can't conclude that from the total alone either.">No, it got worse</button></div>
+<div class="ops"><button type="button" data-q="ok|Right. The same walk is now worth more points. Compare the separate lines and the video.">There's no way to know yet</button><button type="button" data-q="What changed was the yardstick. The same walk now adds up to more.">Yes, because the score went up</button><button type="button" data-q="You can't conclude that from the total alone either.">No, it is walking worse now</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Dig deeper</h4>
 <details><summary>What about walking on uneven ground?</summary><p>The trainer gives harder ground to robots that do well. There are 10 levels, with steps from 0 to 10 centimeters (0 to about 4 inches). The robot moves up a level if it finishes more than 4 meters (about 13 feet) from the start. If it walks less than half as far as the requested speed would take it, it moves down. The kit applies this rule to the numbers you give it.</p></details>
@@ -747,7 +747,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4 class="faca-t">Get a wave ready for training</h4></div>
 <ol class="faz">
 <li><div><h5>You ask the AI</h5><p>“Check this motion's license for my use.”</p></div><div><h5>What you see</h5><p><code>OK: pode treinar</code> (OK: you can train) or <code>NÃO:</code> (NO), always with the reason.</p></div><div><h5>If it goes wrong</h5><p>The kit doesn't know the dataset? Read the license and fill out the record with the link and date.</p></div></li>
-<li><div><h5>You ask the AI</h5><p>“Create the kit's wave and check the file.”</p></div><div><h5>What you see</h5><p>A 6-second wave, created from scratch, and <code>OK: movimento pronto</code> (OK: motion ready).</p></div><div><h5>If it goes wrong</h5><p>With your own file, the kit warns you if it has degrees instead of radians or centimeters instead of meters.</p></div></li>
+<li><div><h5>You ask the AI</h5><p>“Create the kit's wave and check the file.”</p></div><div><h5>What you see</h5><p>A 6-second wave, created from scratch, and <code>OK: movimento pronto</code> (OK: motion ready).</p></div><div><h5>If it goes wrong</h5><p>With your own file, the kit warns you when the numbers are too large and look like degrees or centimeters. A small motion in the wrong unit can slip through: check the unit with whoever made the file.</p></div></li>
 </ol>
 <div class="quiz"><h4>Check that it's clear</h4>
 <p>A store wants to sell a robot that dances a step from LAFAN1. Is giving credit enough?</p>
@@ -785,7 +785,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </ol>
 <div class="quiz"><h4>Check that it's clear</h4>
 <p>In the second simulator, Lia's robot fell 2 times out of 10. What does Lia write?</p>
-<div class="ops"><button type="button" data-q="Whoever uses the robot will find out about the falls on their own.">That it walks well almost always</button><button type="button" data-q="ok|Right. The fact sheet accepts falls. What it rejects is not counting them.">2 falls out of 10</button><button type="button" data-q="Picking only the good ones turns the test into advertising.">Only the 8 that worked</button></div>
+<div class="ops"><button type="button" data-q="Whoever uses the robot will find out about the falls on their own.">That it walks well almost always</button><button type="button" data-q="ok|Right. The fact sheet accepts falls. What it rejects is not counting them.">That it fell 2 times out of 10</button><button type="button" data-q="Picking only the good ones turns the test into advertising.">Only the 8 that worked</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Dig deeper</h4>
 <details><summary>Does a complete fact sheet guarantee that it walks?</summary><p>No. The kit checks that the proof was reported and that the numbers match up. It doesn't redo the tries.</p></details>

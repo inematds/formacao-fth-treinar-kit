@@ -529,7 +529,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
-<a class="btn ghost" href="#parte-2">Ver el robot que engaña</a>
+<a class="btn ghost" href="#parte-2">Ver la recompensa que engaña</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis. Con Python y Git ya puedes hacer el ensayo.</span></li>
@@ -621,13 +621,13 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <article class="parte" id="parte-1" aria-labelledby="p1h">
 <div class="p-topo"><div>
 <h3 class="p-tit" id="p1h">¿Tu computadora puede entrenar un humanoide?</h3>
-<p class="resposta">Sí puede, si tiene Linux, un procesador común de PC (x86) y una tarjeta NVIDIA. <b>Si no los tiene, haces en ella todo el ensayo</b> y dejas solo el entrenamiento para otra máquina, tuya o alquilada.</p>
+<p class="resposta">Sí puede, si tiene Linux, un procesador común de PC (x86) y una tarjeta NVIDIA con el controlador al día. <b>Si no los tiene, haces en ella todo el ensayo</b> y dejas solo el entrenamiento para otra máquina, tuya o alquilada.</p>
 </div><figure><img alt="Robot humanoide da su primer paso sujeto a un arnés de seguridad" height="600" loading="lazy" src="../assets/parte-1.jpg" width="900"></figure></div>
 <div class="lab">
 <h4>Elige una computadora y mira la respuesta del kit</h4>
-<div class="ops" data-grupo role="group" aria-label="Tipo de computadora"><button type="button" data-ver="a">Linux con tarjeta NVIDIA</button><button type="button" data-ver="b">Igual, con controlador viejo</button><button type="button" data-ver="c">Laptop Windows sin tarjeta</button><button type="button" data-ver="d">ARM con tarjeta NVIDIA</button></div>
+<div class="ops" data-grupo role="group" aria-label="Tipo de computadora"><button type="button" data-ver="a">Linux x86, NVIDIA, controlador 550 o más nuevo</button><button type="button" data-ver="b">Igual, con controlador viejo</button><button type="button" data-ver="c">Laptop Windows sin tarjeta</button><button type="button" data-ver="d">ARM con tarjeta NVIDIA</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="a"><h5><code>TRILHA: TREINAR</code> (RUTA: ENTRENAR)</h5><p>Cumple lo que pide el programa de entrenamiento. Puedes ensayar y entrenar.</p></div>
+<div class="cx" data-caso="a"><h5><code>TRILHA: TREINAR</code> (RUTA: ENTRENAR)</h5><p>La máquina cumple. Antes del primer entrenamiento falta instalar el programa que entrena; la clase 2 del curso muestra cómo, paso a paso.</p></div>
 <div class="cx" data-caso="b"><h5><code>TRILHA: ACOMPANHAR</code> (RUTA: ACOMPAÑAR)</h5><p>Falta poco: el controlador, el programa que maneja la tarjeta, debe ser el 550 o uno más nuevo.</p></div>
 <div class="cx" data-caso="c"><h5><code>TRILHA: ACOMPANHAR</code> (RUTA: ACOMPAÑAR)</h5><p>El ensayo funciona aquí. El entrenamiento necesita otra máquina.</p></div>
 <div class="cx" data-caso="d"><h5><code>TRILHA: ACOMPANHAR</code> (RUTA: ACOMPAÑAR)</h5><p>La tarjeta sirve, pero el programa de entrenamiento no incluye este procesador en su lista. No lo confirmamos.</p></div>
@@ -664,9 +664,9 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="ops" data-grupo role="group" aria-label="Entrenamiento de ejemplo"><button type="button" data-ver="a">Entrenamiento 1</button><button type="button" data-ver="b">Entrenamiento 2</button><button type="button" data-ver="c">Entrenamiento 3</button></div>
 <p class="leg"><span class="l1">recompensa</span> <span class="l2">sigue la velocidad</span></p>
 <div aria-live="polite">
-<div class="cx curva" data-caso="a"><svg viewBox="0 0 300 130" role="img" aria-label="Las dos líneas suben y se detienen"><polyline class="g1" points="0,120 30,77 60,50 90,39 120,33 180,29 240,28 300,28"/><polyline class="g2" points="0,104 30,64 60,42 90,31 120,27 180,23 240,23 300,22"/></svg><div><h5><code>VEREDITO: PLATÔ</code> (VEREDICTO: ESTANCAMIENTO)</h5><p>Dejó de mejorar. Entrenar más no ayuda: cambia una cosa.</p></div></div>
+<div class="cx curva" data-caso="a"><svg viewBox="0 0 300 130" role="img" aria-label="La recompensa sube y el seguimiento de la velocidad cae"><polyline class="g1" points="0,120 30,89 60,60 90,43 120,32 180,22 240,18 300,16"/><polyline class="g2" points="0,79 30,55 60,28 90,28 120,55 150,82 180,94 240,98 300,99"/></svg><div><h5><code>VEREDITO: ATALHO</code> (VEREDICTO: ATAJO)</h5><p>La mayor recompensa de las tres, y dejó de obedecer.</p></div></div>
 <div class="cx curva" data-caso="b"><svg viewBox="0 0 300 130" role="img" aria-label="La recompensa sube y se desploma a la mitad"><polyline class="g1" points="0,120 30,79 60,56 90,46 150,41 180,45 210,90 240,114 300,114"/><polyline class="g2" points="0,108 30,78 60,56 90,42 120,34 180,26 240,24 300,23"/></svg><div><h5><code>VEREDITO: COLAPSO</code> (VEREDICTO: COLAPSO)</h5><p>Desaprendió. Vuelve a la copia guardada antes de la caída.</p></div></div>
-<div class="cx curva" data-caso="c"><svg viewBox="0 0 300 130" role="img" aria-label="La recompensa sube y el seguimiento de la velocidad cae"><polyline class="g1" points="0,120 30,89 60,60 90,43 120,32 180,22 240,18 300,16"/><polyline class="g2" points="0,79 30,55 60,28 90,28 120,55 150,82 180,94 240,98 300,99"/></svg><div><h5><code>VEREDITO: ATALHO</code> (VEREDICTO: ATAJO)</h5><p>La mayor recompensa de las tres, y dejó de obedecer.</p></div></div>
+<div class="cx curva" data-caso="c"><svg viewBox="0 0 300 130" role="img" aria-label="Las dos líneas suben y se detienen"><polyline class="g1" points="0,120 30,77 60,50 90,39 120,33 180,29 240,28 300,28"/><polyline class="g2" points="0,104 30,64 60,42 90,31 120,27 180,23 240,23 300,22"/></svg><div><h5><code>VEREDITO: PLATÔ</code> (VEREDICTO: ESTANCAMIENTO)</h5><p>Dejó de mejorar. Entrenar más no ayuda: cambia una cosa.</p></div></div>
 </div>
 <p class="mini">Entrenamientos inventados por el kit para practicar. Ninguno viene de un entrenamiento real.</p>
 </div>
@@ -679,7 +679,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </ol>
 <div class="quiz"><h4>Comprueba si quedó claro</h4>
 <p>En el entrenamiento de Ana, la recompensa batió un récord y la línea “sigue la velocidad” cayó a la mitad. ¿Qué concluye Ana?</p>
-<div class="ops"><button type="button" data-q="La suma no dice de dónde salieron los puntos. Aquí, el punto que importa bajó.">Fue el mejor entrenamiento</button><button type="button" data-q="Más tiempo refuerza lo que ya encontró. Primero descubre de dónde salen los puntos.">Falta entrenar más</button><button type="button" data-q="ok|Correcto. Gana puntos sin hacer lo que se le pidió. El video muestra cómo.">El robot encontró un atajo</button></div>
+<div class="ops"><button type="button" data-q="La suma no dice de dónde salieron los puntos. Aquí, el punto que importa bajó.">Fue el mejor de los tres</button><button type="button" data-q="Más tiempo refuerza lo que ya encontró. Primero descubre de dónde salen los puntos.">Falta entrenar un poco más</button><button type="button" data-q="ok|Correcto. Gana puntos sin hacer lo que se le pidió. El video muestra cómo.">El robot encontró un atajo</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Más a fondo</h4>
 <details><summary>¿Cuáles son las cinco líneas?</summary><p>Recompensa, duración de cada intento, exploración (cuánto sigue probando), si sigue la velocidad pedida y caídas.</p></details>
@@ -712,7 +712,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </ol>
 <div class="quiz"><h4>Comprueba si quedó claro</h4>
 <p>Davi duplicó el valor de los puntos por seguir la velocidad, y la recompensa subió. ¿Mejoró el robot?</p>
-<div class="ops"><button type="button" data-q="ok|Correcto. La misma forma de caminar pasó a valer más puntos. Compara las líneas por separado y el video.">Todavía no se puede saber</button><button type="button" data-q="Lo que cambió fue la regla de medir. La misma forma de caminar ahora suma más.">Sí, el puntaje subió</button><button type="button" data-q="Tampoco se puede concluir eso solo por la suma.">No, empeoró</button></div>
+<div class="ops"><button type="button" data-q="ok|Correcto. La misma forma de caminar pasó a valer más puntos. Compara las líneas por separado y el video.">Todavía no se puede saber</button><button type="button" data-q="Lo que cambió fue la regla de medir. La misma forma de caminar ahora suma más.">Sí, porque el puntaje subió</button><button type="button" data-q="Tampoco se puede concluir eso solo por la suma.">No, ahora camina peor</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Más a fondo</h4>
 <details><summary>¿Y para caminar en terreno irregular?</summary><p>El entrenador le da un terreno más difícil a quien avanza bien. Son 10 niveles, con escalones de 0 a 10 centímetros. El robot sube de nivel si termina a más de 4 metros del inicio. Si camina menos de la mitad de lo que daría la velocidad pedida, baja de nivel. El kit aplica esta regla a los números que le des.</p></details>
@@ -747,7 +747,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4 class="faca-t">Deja un saludo listo para el entrenamiento</h4></div>
 <ol class="faz">
 <li><div><h5>Le pides a la IA</h5><p>“Revisa si la licencia de este movimiento permite mi uso.”</p></div><div><h5>Aparece</h5><p><code>OK: pode treinar</code> (OK: puedes entrenar) o <code>NÃO:</code> (NO), siempre con el motivo.</p></div><div><h5>Si algo sale mal</h5><p>¿El kit no conoce la base de datos? Lee la licencia y llena la ficha con el enlace y la fecha.</p></div></li>
-<li><div><h5>Le pides a la IA</h5><p>“Crea el saludo del kit y revisa el archivo.”</p></div><div><h5>Aparece</h5><p>Un saludo de 6 segundos, creado desde cero, y <code>OK: movimento pronto</code> (OK: movimiento listo).</p></div><div><h5>Si algo sale mal</h5><p>En un archivo tuyo, el kit avisa si hay grados en lugar de radianes o centímetros en lugar de metros.</p></div></li>
+<li><div><h5>Le pides a la IA</h5><p>“Crea el saludo del kit y revisa el archivo.”</p></div><div><h5>Aparece</h5><p>Un saludo de 6 segundos, creado desde cero, y <code>OK: movimento pronto</code> (OK: movimiento listo).</p></div><div><h5>Si algo sale mal</h5><p>En un archivo tuyo, el kit avisa cuando los números son demasiado grandes y parecen grados o centímetros. Un movimiento pequeño en la unidad equivocada puede pasar: confirma la unidad con quien hizo el archivo.</p></div></li>
 </ol>
 <div class="quiz"><h4>Comprueba si quedó claro</h4>
 <p>Una tienda quiere vender un robot que baila un paso de LAFAN1. ¿Basta con dar el crédito?</p>
@@ -785,7 +785,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </ol>
 <div class="quiz"><h4>Comprueba si quedó claro</h4>
 <p>En el segundo simulador, el robot de Lia se cayó 2 veces de 10. ¿Qué escribe Lia?</p>
-<div class="ops"><button type="button" data-q="Quien use el robot va a descubrir las caídas sin ayuda.">Que casi siempre camina bien</button><button type="button" data-q="ok|Correcto. La ficha acepta caídas. Lo que no acepta es que no se cuenten.">2 caídas de 10</button><button type="button" data-q="Elegir solo los buenos convierte la prueba en propaganda.">Solo los 8 que salieron bien</button></div>
+<div class="ops"><button type="button" data-q="Quien use el robot va a descubrir las caídas sin ayuda.">Que casi siempre camina bien</button><button type="button" data-q="ok|Correcto. La ficha acepta caídas. Lo que no acepta es que no se cuenten.">Que se cayó 2 veces de 10</button><button type="button" data-q="Elegir solo los buenos convierte la prueba en propaganda.">Solo los 8 que salieron bien</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Más a fondo</h4>
 <details><summary>¿La ficha completa garantiza que camina?</summary><p>No. El kit revisa si la prueba se declaró y si los números coinciden. No repite los intentos.</p></details>
