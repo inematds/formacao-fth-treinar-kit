@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "rKmSVmPnm1k",
+   "titulo": "O robô anda perfeito, até o empurrão: ensine um humanoide e prove que ele aprendeu | FTH",
+   "data": "2026-12-29",
+   "canal": "",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
+   "id": "3dSJy6VMn88",
+   "titulo": "Não acredite só no vídeo do robô: no simulador, um empurrão mais forte derrubou 19 em 30 | FTH",
+   "data": "2026-12-29",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  }
+ ]
+}
