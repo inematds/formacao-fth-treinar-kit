@@ -529,7 +529,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copy the prompt and start</a>
-<a class="btn ghost" href="#parte-2">See the reward that misleads</a>
+<a class="btn ghost" href="#parte-2" onclick="document.querySelector('#parte-2 [data-ver=a]').click()">See how the reward misleads</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free. With Python and Git, you can do the practice run.</span></li>
@@ -627,7 +627,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4>Pick a computer and see the kit's answer</h4>
 <div class="ops" data-grupo role="group" aria-label="Type of computer"><button type="button" data-ver="a">Linux x86, NVIDIA, driver 550 or newer</button><button type="button" data-ver="b">Same, with an old driver</button><button type="button" data-ver="c">Windows laptop, no card</button><button type="button" data-ver="d">ARM with NVIDIA card</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="a"><h5><code>TRILHA: TREINAR</code> (TRACK: TRAIN)</h5><p>The machine qualifies. Before the first training, you still need to install the trainer; lesson 2 of the course shows how, step by step.</p></div>
+<div class="cx" data-caso="a"><h5><code>TRILHA: TREINAR</code> (TRACK: TRAIN)</h5><p>The machine qualifies. Before the first training, you still need two programs: Conda, which keeps each install separate, and the trainer. Lesson 2 of the course shows how, step by step.</p></div>
 <div class="cx" data-caso="b"><h5><code>TRILHA: ACOMPANHAR</code> (TRACK: FOLLOW ALONG)</h5><p>Almost there: the driver, the program that controls the card, must be version 550 or newer.</p></div>
 <div class="cx" data-caso="c"><h5><code>TRILHA: ACOMPANHAR</code> (TRACK: FOLLOW ALONG)</h5><p>The practice run works here. Training needs another machine.</p></div>
 <div class="cx" data-caso="d"><h5><code>TRILHA: ACOMPANHAR</code> (TRACK: FOLLOW ALONG)</h5><p>The card works, but the trainer doesn't list this processor. We haven't confirmed it.</p></div>
@@ -638,7 +638,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <ol class="faz">
 <li><div><h5>You ask the AI</h5><p>“Run the machine check and explain what's missing.”</p></div><div><h5>What you see</h5><p>One line per item and the track: train or follow along.</p></div><div><h5>If it goes wrong</h5><p>Got follow along? Do the practice run. It works the same way.</p></div></li>
 <li><div><h5>You ask the AI</h5><p>“Do the math for the standard training.”</p></div><div><h5>What you see</h5><p><code>227,6 dias de um robô só</code> (227.6 days for a single robot), lived by 4,096 robots at the same time.</p></div><div><h5>If it goes wrong</h5><p>Ran out of memory on the card? Lower the number of robots and redo the math.</p></div></li>
-<li><div><h5>You run the short test</h5><p>On the machine with the card: 64 robots, 5 rounds.</p></div><div><h5>What you see</h5><p>The training folder, with your card's speed on the screen.</p></div><div><h5>If it goes wrong</h5><p>Don't start the long training. Fix the installation first.</p></div></li>
+<li><div><h5>You run the short test</h5><p>On the machine with the card: 64 robots, 5 iterations.</p></div><div><h5>What you see</h5><p>The training folder, with your card's speed on the screen.</p></div><div><h5>If it goes wrong</h5><p>Don't start the long training. Fix the installation first.</p></div></li>
 </ol>
 <div class="quiz"><h4>Check that it's clear</h4>
 <p>Caio has a Windows laptop with no NVIDIA card. What can Caio do today?</p>
@@ -646,7 +646,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Dig deeper</h4>
 <details><summary>How many hours does it take?</summary><p>The kit doesn't guess. The time depends on the card, and we haven't measured it yet. The short test shows how many steps per second yours does. With that number, the kit calculates the hours.</p></details>
-<details><summary>What are the 227.6 days?</summary><p>It's how long a single robot would take to live through the standard training: 4,096 robots, 24 steps per round, 10,001 rounds. That adds up to 983 million steps of 0.02 seconds.</p></details>
+<details><summary>What are the 227.6 days?</summary><p>It's how long a single robot would take to live through the standard training: 4,096 robots, 24 steps per iteration, 10,001 iterations. That adds up to 983 million steps of 0.02 seconds.</p></details>
 <details><summary>How much memory does the card need?</summary><p>We found no minimum in the trainer's documentation as of December 28, 2026. That's why you start with 64 robots.</p></details>
 <details><summary>Can I rent the machine?</summary><p>Yes. It needs Linux, an x86 processor, and an NVIDIA card. Run the kit's check on it before installing everything else.</p></details>
 </div>
@@ -660,9 +660,9 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="resposta">Not always. The reward is the sum of several scores. <b>The robot can gain on one and drop what you asked for.</b> So you look at the total and, next to it, whether it follows the speed you asked for.</p>
 </div><figure><img alt="Robot walks in a circle on a trail of light, far from the finish line" height="600" loading="lazy" src="../assets/parte-2.jpg" width="900"></figure></div>
 <div class="lab">
-<h4>Switch the training and compare the two lines</h4>
+<h4>Switch between runs and compare the two lines</h4>
 <div class="ops" data-grupo role="group" aria-label="Example training"><button type="button" data-ver="a">Training 1</button><button type="button" data-ver="b">Training 2</button><button type="button" data-ver="c">Training 3</button></div>
-<p class="leg"><span class="l1">reward</span> <span class="l2">follows the speed</span></p>
+<p class="leg"><span class="l1">reward</span> <span class="l2">speed tracking</span></p>
 <div aria-live="polite">
 <div class="cx curva" data-caso="a"><svg viewBox="0 0 300 130" role="img" aria-label="The reward goes up and speed following goes down"><polyline class="g1" points="0,120 30,89 60,60 90,43 120,32 180,22 240,18 300,16"/><polyline class="g2" points="0,79 30,55 60,28 90,28 120,55 150,82 180,94 240,98 300,99"/></svg><div><h5><code>VEREDITO: ATALHO</code> (VERDICT: SHORTCUT)</h5><p>The highest reward of the three, and it stopped obeying.</p></div></div>
 <div class="cx curva" data-caso="b"><svg viewBox="0 0 300 130" role="img" aria-label="The reward goes up and crashes halfway through"><polyline class="g1" points="0,120 30,79 60,56 90,46 150,41 180,45 210,90 240,114 300,114"/><polyline class="g2" points="0,108 30,78 60,56 90,42 120,34 180,26 240,24 300,23"/></svg><div><h5><code>VEREDITO: COLAPSO</code> (VERDICT: COLLAPSE)</h5><p>It forgot what it knew. Go back to the copy saved before the drop.</p></div></div>
@@ -678,14 +678,14 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <li><div><h5>You watch</h5><p>Open the robot in the simulator and see if it does what you asked.</p></div><div><h5>What you see</h5><p>What the curve doesn't show: a dragging foot, spinning, jerky moves.</p></div><div><h5>If it goes wrong</h5><p>The video disagrees with the curve? Trust the video.</p></div></li>
 </ol>
 <div class="quiz"><h4>Check that it's clear</h4>
-<p>In Ana's training, the reward hit a record and the “follows the speed” line fell by half. What should Ana conclude?</p>
+<p>In Ana's training, the reward hit a record and the “speed tracking” line fell by half. What should Ana conclude?</p>
 <div class="ops"><button type="button" data-q="The total doesn't say where the score came from. Here, the score that matters went down.">It was the best training of the three</button><button type="button" data-q="More time reinforces what it already found. First, find out where the score comes from.">It needs a little more training</button><button type="button" data-q="ok|Right. It earns points without doing what was asked. The video shows how.">The robot found a shortcut</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Dig deeper</h4>
 <details><summary>What are the five lines?</summary><p>Reward, length of each attempt, exploration (how much it's still experimenting), whether it follows the speed you asked for, and falls.</p></details>
 <details><summary>Is the verdict proof?</summary><p>No. It's a simple rule that tells you where to look. You make the call, by watching the robot in the simulator.</p></details>
-<details><summary>Can I go back in time?</summary><p>Yes. In the default walking task, the training saves a copy every 100 rounds. The kit tells you which round the best stretch was near.</p></details>
-<details><summary>The curve dropped near round 5,000. Is it a collapse?</summary><p>Maybe not. With the default settings, the trainer starts asking for higher speeds there. Wait and see if it recovers.</p></details>
+<details><summary>Can I go back in time?</summary><p>Yes. In the default walking task, the training saves a copy every 100 iterations. The kit tells you which iteration the best stretch was near.</p></details>
+<details><summary>The curve dropped near iteration 5,000. Is it a collapse?</summary><p>Maybe not. With the default settings, the trainer starts asking for higher speeds there. Wait and see if it recovers.</p></details>
 </div>
 <p class="analogia"><b>Like in everyday life:</b> a salesperson paid per call makes lots of calls and few sales.</p>
 <p class="guarde"><span>Remember this</span> The total says it earned points. The separate line says whether they came from what you asked for.</p>
@@ -700,7 +700,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4>It walks with jerky steps. How many knobs do you turn?</h4>
 <div class="ops" data-grupo role="group" aria-label="How many changes"><button type="button" data-ver="a">One knob</button><button type="button" data-ver="b">Three knobs</button></div>
 <div aria-live="polite">
-<div data-caso="a"><ul class="fila tres-f"><li class="sim"><b>Penalize jerky moves</b><span>from 0.05 to 0.1</span></li><li><b>Step rhythm</b><span>same</span></li><li><b>Follow the speed</b><span>same</span></li></ul><p class="moral"><code>OK: uma mudança só (confirme com outra semente)</code> (OK: only one change; confirm with another seed) If the walk changed, you know why. The seed is the random starting point of a training run.</p></div>
+<div data-caso="a"><ul class="fila tres-f"><li class="sim"><b>Penalize jerky moves</b><span>from 0.05 to 0.1</span></li><li><b>Step rhythm</b><span>same</span></li><li><b>Follow the speed</b><span>same</span></li></ul><p class="moral"><code>OK: uma mudança só (confirme com outra semente)</code> (OK: only one change; confirm with another seed) If the walk changed, you know why. The seed is the number that starts the random choices in a training run.</p></div>
 <div data-caso="b"><ul class="fila tres-f"><li class="nao"><b>Penalize jerky moves</b><span>from 0.05 to 0.1</span></li><li class="nao"><b>Step rhythm</b><span>from 0.5 to 1</span></li><li class="nao"><b>Follow the speed</b><span>from 1 to 1.5</span></li></ul><p class="moral"><code>NÃO: 3 mudanças juntas; qual delas fez efeito?</code> (NO: 3 changes at once; which one had an effect?) The reward may even go up, and you don't know what to keep.</p></div>
 </div>
 </div>
@@ -717,7 +717,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="fundo"><h4>Dig deeper</h4>
 <details><summary>What about walking on uneven ground?</summary><p>The trainer gives harder ground to robots that do well. There are 10 levels, with steps from 0 to 10 centimeters (0 to about 4 inches). The robot moves up a level if it finishes more than 4 meters (about 13 feet) from the start. If it walks less than half as far as the requested speed would take it, it moves down. The kit applies this rule to the numbers you give it.</p></details>
 <details><summary>Will it climb my stairs?</summary><p>Don't count on it. The tallest step in the standard training is 10 centimeters (about 4 inches), lower than an ordinary stair step.</p></details>
-<details><summary>Why repeat with another seed?</summary><p>Because the random starting point changes the training. If the improvement disappears with a different one, it was luck.</p></details>
+<details><summary>Why repeat with another seed?</summary><p>Because a different seed changes the random choices in the training. If the improvement disappears with a different one, it was luck.</p></details>
 <details><summary>How does the kit know what changed?</summary><p>The trainer saves all the settings along with each training run. The kit compares the two files, line by line.</p></details>
 </div>
 <p class="analogia"><b>Like in everyday life:</b> if you change the salt, the heat, and the pot on the same day, you don't know what saved the beans.</p>
@@ -780,7 +780,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="faca-cab"><p class="kicker">How to do it</p>
 <h4 class="faca-t">Put together a fact sheet someone else can check</h4></div>
 <ol class="faz">
-<li><div><h5>You count the falls</h5><p>On a machine with a graphics card, the kit includes a counter: 30 tries, 3 random draws, with pushes.</p></div><div><h5>What you see</h5><p>The text ready to paste into the fact sheet.</p></div><div><h5>If it goes wrong</h5><p>Did it fall a lot? Write down the number and go back to part 3.</p></div></li>
+<li><div><h5>You count the falls</h5><p>On a machine with a graphics card, the kit includes a counter: 30 tries, 3 different seeds, with pushes.</p></div><div><h5>What you see</h5><p>The text ready to paste into the fact sheet.</p></div><div><h5>If it goes wrong</h5><p>Did it fall a lot? Write down the number and go back to part 3.</p></div></li>
 <li><div><h5>You ask the AI</h5><p>“Create the fact sheet and tell me what's missing.”</p></div><div><h5>What you see</h5><p>A <code>falta:</code> (missing) line for each point without proof.</p></div><div><h5>If it goes wrong</h5><p>Don't make up a number to pass. Run the test.</p></div></li>
 </ol>
 <div class="quiz"><h4>Check that it's clear</h4>
@@ -828,11 +828,11 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <section id="quanto-custa"><div class="wrap">
 <p class="kicker">How much it costs</p>
 <h2>The kit and the course are free. The graphics card is not.</h2>
-<p class="sub">Nothing here charges per use. If you ask an AI for help, it uses up your plan's limit.</p>
+<p class="sub">Nothing here charges per use. If you ask an AI for help, that usage counts toward your plan's limit.</p>
 <div class="tres-c">
 <div class="bloco"><h3>To practice</h3><p class="mut">Nothing. The kit runs on the computer you already have, with Python. It doesn't use the internet once downloaded.</p></div>
 <div class="bloco"><h3>To train</h3><p class="mut">A Linux computer with an NVIDIA card, your own or rented. Check the price on the service's website. Unitree's training program is open source.</p></div>
-<div class="bloco"><h3>For the real robot</h3><p class="mut">This kit doesn't need one. If you ever plan to buy one, first see <a href="https://inematds.github.io/treine-seu-humanoide/guia/" target="_blank" rel="noopener">what each model lets you teach it</a>.</p></div>
+<div class="bloco"><h3>For the real robot</h3><p class="mut">This kit doesn't need one. If you ever plan to buy one, first see <a href="https://inematds.github.io/treine-seu-humanoide/guia/en/" target="_blank" rel="noopener">what each model lets you teach it</a>.</p></div>
 </div>
 </div></section>
 
@@ -884,7 +884,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h3>And what comes with it</h3>
 <ul class="lista sim">
 <li><div><strong>Scripts for the machine with a graphics card</strong><span>install, test, train, tune, imitate, terrain, and count falls. Checked against the code, not yet run by us.</span></div></li>
-<li><div><strong>Fall counter</strong><span>30 tries with a push, across 3 random draws, to fill out the fact sheet.</span></div></li>
+<li><div><strong>Fall counter</strong><span>30 tries with a push, across 3 different seeds, to fill out the fact sheet.</span></div></li>
 <li><div><strong>Five practice training runs</strong><span>made up, with a notice on screen, so you can learn to read them.</span></div></li>
 <li><div><strong>Sample forms</strong><span>for machine, license, and proof, both good and bad.</span></div></li>
 <li><div><strong>16 automated tests</strong><span>check the kit's answers in seconds.</span></div></li>

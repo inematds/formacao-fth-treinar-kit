@@ -529,7 +529,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copiar o pedido e começar</a>
-<a class="btn ghost" href="#parte-2">Ver a recompensa que engana</a>
+<a class="btn ghost" href="#parte-2" onclick="document.querySelector('#parte-2 [data-ver=a]').click()">Ver como a recompensa engana</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. Com Python e Git, você já roda o ensaio.</span></li>
@@ -627,7 +627,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4>Escolha um computador e veja a resposta do kit</h4>
 <div class="ops" data-grupo role="group" aria-label="Tipo de computador"><button type="button" data-ver="a">Linux x86, NVIDIA, driver 550 ou mais novo</button><button type="button" data-ver="b">O mesmo, com driver antigo</button><button type="button" data-ver="c">Notebook Windows sem placa</button><button type="button" data-ver="d">ARM com placa NVIDIA</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="a"><h5><code>TRILHA: TREINAR</code></h5><p>A máquina atende. Antes do primeiro treino, falta instalar o treinador; a aula 2 do curso mostra como, passo a passo.</p></div>
+<div class="cx" data-caso="a"><h5><code>TRILHA: TREINAR</code></h5><p>A máquina atende. Antes do primeiro treino, faltam dois programas: o Conda, que separa cada instalação, e o treinador. A aula 2 do curso mostra como, passo a passo.</p></div>
 <div class="cx" data-caso="b"><h5><code>TRILHA: ACOMPANHAR</code></h5><p>Falta pouco: o driver, programa que controla a placa, precisa ser o 550 ou mais novo.</p></div>
 <div class="cx" data-caso="c"><h5><code>TRILHA: ACOMPANHAR</code></h5><p>O ensaio roda aqui. O treino pede outra máquina.</p></div>
 <div class="cx" data-caso="d"><h5><code>TRILHA: ACOMPANHAR</code></h5><p>A placa serve, mas o treinador não lista esse processador. Não confirmamos.</p></div>

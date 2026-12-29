@@ -34,7 +34,7 @@ Remember that the sample training runs are made up. Don't install the training p
 
 ## How much it costs
 
-The kit, the guide, and the course are free, and nothing here charges per use. If you ask an AI for help, it uses up your plan's limit. To train for real, you need a Linux computer with an NVIDIA card, your own or rented: check the price on the service's website. You don't need the robot.
+The kit, the guide, and the course are free, and nothing here charges per use. If you ask an AI for help, that usage counts toward your plan's limit. To train for real, you need a Linux computer with an NVIDIA card, your own or rented: check the price on the service's website. You don't need the robot.
 
 ## What's in the kit
 
